@@ -35,5 +35,6 @@ s and saw the crowd 10 feet in `front` of me part, and everyone turn and start r
 
 ```
 s and saw the crowd 10 feet in front of me part, and everyone turn and start running," Desere Lee, a student at Florida Gulf State University who was at the event, told NBC New
+```
 
-[NBC News](http://www.nbcnews.com/)
+[NBC News](http://www.nbcnews.com)
